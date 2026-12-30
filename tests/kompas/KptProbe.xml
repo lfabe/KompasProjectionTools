@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<application id="KptProbe" libName="KptProbe" title="KptProjection SDK test" showInMenu="false">
+  <appCommand id="1" title="KptProjection SDK test"/>
+  <menu id="KptProbe"><appItem id="1"/></menu>
+</application>

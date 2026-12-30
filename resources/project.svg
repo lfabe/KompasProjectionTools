@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+  <title>Спроецировать объект</title>
+  <path id="base" d="M4 8H16L12 16H0Z M5 9L11 12L13 9Z
+    M4 1H6V2H5V3H4Z M7 1H9V2H7Z M10 1H12V3H11V2H10Z
+    M4 4H5V5H6V6H4Z M7 5H9V6H7Z M10 5H11V4H12V6H10Z"/>
+  <path id="accent" d="M4 6H5V8H4Z M11 6H12V8H11Z"/>
+</svg>

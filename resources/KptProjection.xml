@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<application id="KptProjection" libName="KptProjection"
+             title="Спроецировать с центрами" groupName="Инструменты эскиза"
+             appIcon="E101" iconFont="#KPT Projection Base" iconAccentFont="#KPT Projection Accent"
+             showInMenu="true" helpId="KptProjection" helpDb="KptProjection">
+  <appCommand id="1" title="Спроецировать с центрами" appIcon="E101"
+              description="Построить проекцию объекта, пересечение с эскизом или точки центров окружностей"/>
+  <toolBarSet id="REGIME_SKETCH_TOOLS">
+    <toolBar id="KptProjection_Sketch" title="Проекция" columnsCount="1" compressed="false">
+      <appCommand id="1"/>
+    </toolBar>
+  </toolBarSet>
+  <menu id="KptProjection">
+    <appItem id="1"/>
+  </menu>
+</application>
